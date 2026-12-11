@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b486b,100:3b8686&height=200&section=header&text=Papontee%20Jaideesakunee&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20Voice%20AI%20%C2%B7%20Applied%20LLMs&descSize=18&descAlignY=58" alt="header"/>
 
 <a href="https://github.com/aatuodcrd">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=3B8686&center=true&vCenter=true&width=620&lines=AI+Engineer+%40+Boutique+Corporation;Agentic+AI+%C2%B7+Voice+AI+%C2%B7+RAG+%C2%B7+LLMs;Designing+%26+shipping+production+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=3B8686&center=true&vCenter=true&width=620&lines=AI+Engineer+%40+Boutique+Corporation;Sole%2C+forward-deployed+engineer;Agentic+AI+%C2%B7+Voice+AI+%C2%B7+RAG+%C2%B7+LLMs;Designing+%26+shipping+production+AI" alt="Typing SVG" />
 </a>
 
 <p>
@@ -21,9 +21,29 @@
 
 **AI Engineer** specializing in **AI agents, voice-driven systems & applied LLMs** — strong mathematical foundations, shipping AI to production.
 
-- 🔭 **Sole, forward-deployed engineer** building **internal platforms & applied AI** in the CEO Office at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)** · prev. AI Engineer at **[True Digital / TrueX AI](https://www.truedigital.com/th/)** (internship) · AI Engineer at **[BOTNOI](https://botnoigroup.com/)** (internship, then part-time)
+- 🔭 **Now:** the **sole, forward-deployed engineer** in the CEO Office at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)**: requirements come straight from leadership, hotel teams and customers, and I own each product from spec to production
+- ⏮️ **Before:** AI Engineer at **[True Digital / TrueX AI](https://www.truedigital.com/th/)** (internship) · AI Engineer at **[BOTNOI](https://botnoigroup.com/)** (internship, then part-time)
 - 🎓 5+ yrs tutoring **Math & Science** — added **Calculus, ML & AI** in the last ~3 yrs (math only now)
 - 💬 Ask me about **AI agents · RAG · voice AI · computer vision**
+
+<!-- ===================== NOW AT BC ===================== -->
+## 🏨 Now at Boutique Corporation
+
+Sole engineer, working forward-deployed for a listed hotel group's CEO Office: internal platforms and AI products for the group's hotels.
+
+| Area | What I shipped |
+|---|---|
+| 🛰️ **AI Visibility** | Engine that queries 4 LLM providers (OpenAI, Anthropic, Gemini, Perplexity) with each hotel's positioning and scores how AI assistants recommend it |
+| 🍽️ **Guest menu assistant** | 16-language chatbot grounded in server-side tools; 58+ rounds of blind evals took allergy-safe suggestions from **44.9% → 100%** |
+| 📊 **Revenue & exec AI** | AI revenue assistant for revenue management + LLM-generated executive briefings from live hotel and competitor-rate data |
+| 🛟 **AI helpdesk** | Answers with citations from a knowledge base, plus an LLM ticket router |
+| 📞 **Voice AI** | Build-vs-buy study for an AI telephone operator: Whisper large-v3 / MLX / Typhoon ASR on CPU at 22× realtime; 0.28 s end-of-turn detection cut caller interruptions **92% → ~9%** |
+| ☁️ **Platform & cloud** | Shared sign-in and role-based access control across the group's apps; led the move to AWS with zero downtime and **~60% lower** cloud cost |
+| ⚡ **Fast delivery** | Guest QR food ordering from brief to production in **one day** for a hotel opening; deck tool that turns days of formatting into minutes |
+
+**How I work:** AI-native with Claude Code under a test-first pipeline I designed: spec, TDD, automated review gates, release tagging and rollback.
+
+**Skills used:** LLM apps & agents · RAG · LLM evaluation · Voice AI / ASR · Python · TypeScript · React · PostgreSQL · AWS · Docker · CI/CD · product specs & stakeholder management
 
 <!-- ===================== WHAT I BUILD ===================== -->
 ## 🧠 What I Build
@@ -90,7 +110,9 @@
 | 🧠 **Enterprise RAG** | End-to-end **RAG ecosystem** for an insurance provider — RBAC + secure B2B API gateway | `RAG` `FastAPI` `Vector Search` |
 | 🔎 **Agentic Vision** | Object localization rebuilt into an **MCP pipeline** with DINOv3 + semantic embeddings | `DINOv3` `MCP` `Embeddings` |
 | 🛰️ **AI Visibility (AIV)** | Automated **GEO audits** — how a brand surfaces inside LLM/AI answers, scored across models &amp; prompts | `LLMs` `GEO` `Python` |
-| 🏨 **BC AI Platform** | Internal platform for a hotel group — revenue/BI, marketing & ops tools with **GPT-backed analytics** on AWS | `React` `PostgreSQL` `AWS` |
+| 🏨 **BC AI Platform** | Hotel group's internal platform, built and run solo — revenue/BI, marketing & ops tools with **LLM-backed analytics** on AWS | `React` `PostgreSQL` `AWS` |
+| 🍽️ **Multilingual Menu Assistant** | 16-language guest chatbot grounded in server-side tools, hardened over 58+ blind-eval rounds | `LLMs` `Tool calling` `Evals` |
+| 📞 **AI Telephone Operator** | ASR benchmarking + end-of-turn detection for inbound hotel calls (interruptions 92% → ~9%) | `Whisper` `Typhoon ASR` `Voice AI` |
 | ✅ **AI Agent Evaluation** | Sequential-logic framework validating multi-step agent workflows (tool order + data passing) | `LLMs` `MCP` `pytest` |
 | 📰 **[Health Misinformation Detection](https://github.com/aatuodcrd/Zero-Shot-Health-Fake-News-Detection-with-SERP-Based-Context-Retrieval)** | **Zero-shot** health fake-news classification via SERP-based context retrieval | `Python` `NLP` `LLMs` |
 
