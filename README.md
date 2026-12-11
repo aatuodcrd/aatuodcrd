@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/papontee/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=papontee.jai@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="mailto:papontee.jai@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://aatuodcrd.github.io"><img src="https://img.shields.io/badge/Portfolio-3B8686?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.google.com/maps/search/?api=1&query=Bangkok%2C%20Thailand" target="_blank"><img src="https://img.shields.io/badge/Bangkok,%20Thailand-2E2E2E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/></a>
 </p>
@@ -81,6 +81,8 @@
 
 <!-- ===================== FEATURED AI PROJECTS ===================== -->
 ## 🚀 Featured AI Projects
+
+<sub>Most of these were built for employers and clients, so the code is proprietary; only linked projects are public.</sub>
 
 | Project | What I built | Stack |
 |---|---|---|
