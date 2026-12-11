@@ -21,9 +21,9 @@
 
 **AI Engineer** specializing in **AI agents, voice-driven systems & applied LLMs** — strong mathematical foundations, shipping AI to production.
 
-- 🔭 Now building **internal platforms & applied AI** at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)** · prev. **[True Digital / TrueX AI](https://www.truedigital.com/th/)** & **[BOTNOI](https://botnoigroup.com/)**
+- 🔭 Now building **internal platforms & applied AI** at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)** · prev. AI Engineer intern at **[True Digital / TrueX AI](https://www.truedigital.com/th/)** · intern → junior AI engineer at **[BOTNOI](https://botnoigroup.com/)**
 - 🎓 5+ yrs tutoring **Math & Science** — added **Calculus, ML & AI** in the last ~3 yrs
-- 💬 Ask me about **AI agents · RAG · voice AI · computer vision** · 📫 **[papontee.jai@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=papontee.jai@gmail.com)**
+- 💬 Ask me about **AI agents · RAG · voice AI · computer vision**
 
 <!-- ===================== WHAT I BUILD ===================== -->
 ## 🧠 What I Build
@@ -88,7 +88,7 @@
 | 🧠 **Enterprise RAG** | End-to-end **RAG ecosystem** for an insurance provider — RBAC + secure B2B API gateway | `RAG` `FastAPI` `Vector Search` |
 | 🔎 **Agentic Vision** | Object localization rebuilt into an **MCP pipeline** with DINOv3 + semantic embeddings | `DINOv3` `MCP` `Embeddings` |
 | 🛰️ **AI Visibility (AIV)** | Automated **GEO audits** — how a brand surfaces inside LLM/AI answers, scored across models &amp; prompts | `LLMs` `GEO` `Python` |
-| 🏨 **BC AI Platform** | Internal platform for an 8-hotel group — revenue/BI + **GPT-backed analytics**, product-scoped RBAC, and multi-tenant **Row-Level Security** on AWS | `React` `PostgreSQL` `AWS` |
+| 🏨 **BC AI Platform** | Internal platform for a hotel group — revenue/BI, marketing & ops tools with **GPT-backed analytics** on AWS | `React` `PostgreSQL` `AWS` |
 | ✅ **AI Agent Evaluation** | Sequential-logic framework validating multi-step agent workflows (tool order + data passing) | `LLMs` `MCP` `pytest` |
 | 📰 **[Health Misinformation Detection](https://github.com/aatuodcrd/Zero-Shot-Health-Fake-News-Detection-with-SERP-Based-Context-Retrieval)** | **Zero-shot** health fake-news classification via SERP-based context retrieval | `Python` `NLP` `LLMs` |
 
@@ -129,6 +129,6 @@ Things I've helped build in **other people's** repos:
 
 <div align="center">
 
-📄 **[Resume & Portfolio](https://aatuodcrd.github.io)** &nbsp;·&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/papontee/)** &nbsp;·&nbsp; 📫 **[papontee.jai@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=papontee.jai@gmail.com)**
+📄 **[Resume & Portfolio](https://aatuodcrd.github.io)** &nbsp;·&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/papontee/)**
 
 </div>
