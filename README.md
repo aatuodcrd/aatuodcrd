@@ -22,7 +22,7 @@
 **AI Engineer** specializing in **AI agents, voice-driven systems & applied LLMs** — strong mathematical foundations, shipping AI to production.
 
 - 🔭 Now building **internal platforms & applied AI** at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)** · prev. AI Engineer intern at **[True Digital / TrueX AI](https://www.truedigital.com/th/)** · intern → junior AI engineer at **[BOTNOI](https://botnoigroup.com/)**
-- 🎓 5+ yrs tutoring **Math & Science** — added **Calculus, ML & AI** in the last ~3 yrs
+- 🎓 5+ yrs tutoring **Math & Science** — added **Calculus, ML & AI** in the last ~3 yrs (math only now)
 - 💬 Ask me about **AI agents · RAG · voice AI · computer vision**
 
 <!-- ===================== WHAT I BUILD ===================== -->
