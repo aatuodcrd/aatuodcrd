@@ -1,10 +1,10 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b486b,100:3b8686&height=200&section=header&text=Papontee%20Jaideesakunee&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20(Forward%20Deployed)%20%C2%B7%20Agentic%20AI%20%C2%B7%20Voice%20AI%20%C2%B7%20Applied%20LLMs&descSize=18&descAlignY=58" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b486b,100:3b8686&height=200&section=header&text=Papontee%20Jaideesakunee&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Forward%20Deployed%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20Voice%20AI%20%C2%B7%20Applied%20LLMs&descSize=18&descAlignY=58" alt="header"/>
 
 <a href="https://github.com/aatuodcrd">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=3B8686&center=true&vCenter=true&width=620&lines=AI+Engineer+%40+Boutique+Corporation;Forward+Deployed+Engineer+in+the+CEO+Office;Agentic+AI+%C2%B7+Voice+AI+%C2%B7+RAG+%C2%B7+LLMs;Designing+%26+shipping+production+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=3B8686&center=true&vCenter=true&width=620&lines=AI+Engineer;Forward+Deployed+Engineer;Agentic+AI+%C2%B7+Voice+AI+%C2%B7+RAG+%C2%B7+LLMs;Designing+%26+shipping+production+AI" alt="Typing SVG" />
 </a>
 
 <p>
