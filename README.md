@@ -21,13 +21,13 @@
 
 **AI Engineer** specializing in **AI agents, voice-driven systems & applied LLMs** — strong mathematical foundations, shipping AI to production.
 
-- 🔭 **Now:** **AI Engineer (Forward Deployed Engineer)** in the CEO Office at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)**. My company title is AI Engineer; the work is forward deployed: I am the sole engineer, requirements come straight from leadership, hotel teams and customers, and I own each product from spec to production
+- 🔭 **Most recent:** **AI Engineer (Forward Deployed Engineer)** in the CEO Office at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)** (04/2026 – 12/2026). My company title was AI Engineer; the work was forward deployed: I was the sole engineer, requirements came straight from leadership, hotel teams and customers, and I owned each product from spec to production
 - ⏮️ **Before:** AI Engineer at **[True Digital / TrueX AI](https://www.truedigital.com/th/)** (internship) · AI Engineer at **[BOTNOI](https://botnoigroup.com/)** (internship, then part-time)
 - 🎓 5+ yrs tutoring **Math & Science** — added **Calculus, ML & AI** in the last ~3 yrs (math only now)
 - 💬 Ask me about **AI agents · RAG · voice AI · computer vision**
 
 <!-- ===================== NOW AT BC ===================== -->
-## 🏨 Now at Boutique Corporation
+## 🏨 Recent work: Boutique Corporation
 
 **AI Engineer (Forward Deployed Engineer)**: sole engineer, embedded with the business, for a listed hotel group's CEO Office: internal platforms and AI products for the group's hotels.
 
