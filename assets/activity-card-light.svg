@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="20144 contributions in the last year; current streak 3 days; longest streak 34 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="20144 contributions in the last year; current streak 0 days; longest streak 34 days">
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#565f68}
 .v{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:700;font-size:26px;fill:#0b0d10}
@@ -15,7 +15,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#565f
 <rect x=".5" y=".5" width="879" height="299" rx="12" fill="#ffffff" stroke="#e3e6e8"/>
 <text class="v" x="28.0" y="58">20,144</text><text class="l" x="28.0" y="78">contributions · past year</text>
 <line x1="220.0" x2="220.0" y1="28" y2="78" stroke="#e3e6e8"/>
-<text class="v" x="234.0" y="58">3 d</text><text class="l" x="234.0" y="78">current streak</text>
+<text class="v" x="234.0" y="58">0 d</text><text class="l" x="234.0" y="78">current streak</text>
 <line x1="426.0" x2="426.0" y1="28" y2="78" stroke="#e3e6e8"/>
 <text class="v" x="440.0" y="58">34 d</text><text class="l" x="440.0" y="78">longest streak</text>
 <line x1="632.0" x2="632.0" y1="28" y2="78" stroke="#e3e6e8"/>
