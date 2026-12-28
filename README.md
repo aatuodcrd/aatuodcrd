@@ -15,8 +15,8 @@
 I work directly with leadership, operations teams and customers, turn their problem into a spec, then build, ship and run the product myself.
 
 ```yaml
-now:       Assistant Manager - Artificial Intelligence Engineer @ Generali Life Assurance (Thailand)
-before:    AI Engineer (Forward Deployed Engineer) @ Boutique Corporation PCL   # Apr - Dec 2026
+now:       Assistant Manager - Artificial Intelligence Engineer @ Generali Thailand
+before:    AI Engineer (Forward Deployed Engineer) @ Boutique Corporation PCL
 earlier:   [True Digital / TrueX AI, BOTNOI]
 focus:     [AI agents, RAG, voice AI, LLM evaluation, computer vision]
 education: B.Eng. Computer Engineering & AI, GPA 3.92, First Class Honors
