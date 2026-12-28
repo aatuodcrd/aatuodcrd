@@ -23,20 +23,6 @@ education: B.Eng. Computer Engineering & AI, GPA 3.92, First Class Honors
 also:      part-time math tutor since 2020
 ```
 
-## How I ship AI
-
-```mermaid
-flowchart LR
-  P([Business problem]) --> S[Spec]
-  S --> A{{Agent}}
-  A <--> T[Tools · MCP]
-  A <--> K[(Knowledge · RAG)]
-  A --> E[Evals]
-  E -- fails --> A
-  E -- passes --> R([Production])
-  R -- traces --> E
-```
-
 ## Previous work: Boutique Corporation
 
 **AI Engineer (Forward Deployed Engineer)**: sole engineer, embedded with the business, for a listed hotel group's CEO Office: internal platforms and AI products for the group's hotels.
