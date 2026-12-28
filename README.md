@@ -21,13 +21,14 @@
 
 **AI Engineer** who works as a **forward deployed engineer**: I work directly with leadership, operations teams and customers, turn their problem into a spec, then build, ship and run the product myself. Focus: **AI agents, voice-driven systems & applied LLMs**.
 
-- 🔭 **Most recent:** **AI Engineer (Forward Deployed Engineer)** in the CEO Office at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)** (04/2026 – 12/2026). My company title was AI Engineer; the work was forward deployed: I was the sole engineer, requirements came straight from leadership, hotel teams and customers, and I owned each product from spec to production
-- ⏮️ **Before:** AI Engineer at **[True Digital / TrueX AI](https://www.truedigital.com/th/)** (internship) · AI Engineer at **[BOTNOI](https://botnoigroup.com/)** (internship, then part-time)
+- 🔭 **Now:** **Assistant Manager - Artificial Intelligence Engineer** at **Generali Life Assurance (Thailand)** (12/2026 – Present)
+- ⏮️ **Previously:** **AI Engineer (Forward Deployed Engineer)** in the CEO Office at **[Boutique Corporation (PCL)](https://www.boutiquecorporation.com/th/home)** (04/2026 – 12/2026). My company title was AI Engineer; the work was forward deployed: I was the sole engineer, requirements came straight from leadership, hotel teams and customers, and I owned each product from spec to production
+- 🧩 **Before that:** AI Engineer at **[True Digital / TrueX AI](https://www.truedigital.com/th/)** (internship) · AI Engineer at **[BOTNOI](https://botnoigroup.com/)** (internship, then part-time)
 - 🎓 Part-time **math tutor**, 5+ yrs tutoring **Math & Science** (added **Calculus, ML & AI** in the last ~3 yrs)
 - 💬 Ask me about **AI agents · RAG · voice AI · computer vision**
 
 <!-- ===================== NOW AT BC ===================== -->
-## 🏨 Recent work: Boutique Corporation
+## 🏨 Previous work: Boutique Corporation
 
 **AI Engineer (Forward Deployed Engineer)**: sole engineer, embedded with the business, for a listed hotel group's CEO Office: internal platforms and AI products for the group's hotels.
 
