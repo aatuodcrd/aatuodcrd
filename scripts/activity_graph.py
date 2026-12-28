@@ -103,9 +103,9 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:{p["
     o.append("</svg>")
     return "\n".join(o)
 
-PALETTES = {  # matches aatuodcrd.github.io tokens
-    "assets/activity-card-dark.svg": dict(bg="#0d1117", line="#262c33", text="#e7ecef", muted="#8a939c", a1="#4fd1c5", a2="#8b8bf5"),
-    "assets/activity-card-light.svg": dict(bg="#ffffff", line="#e3e6e8", text="#0b0d10", muted="#565f68", a1="#0d7d8c", a2="#5757d6"),
+PALETTES = {  # same navy/blue set as scripts/hero.py
+    "assets/activity-card-dark.svg": dict(bg="#0e1628", line="#24365e", text="#e8eef8", muted="#a9bbd8", a1="#6ea8ff", a2="#9cc9ff"),
+    "assets/activity-card-light.svg": dict(bg="#f6f8fc", line="#d3deef", text="#1c2433", muted="#46546d", a1="#2f6fe0", a2="#1f55b8"),
 }
 
 if __name__ == "__main__":
