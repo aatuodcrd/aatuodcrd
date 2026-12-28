@@ -23,23 +23,6 @@ education: B.Eng. Computer Engineering & AI, GPA 3.92, First Class Honors
 also:      part-time math tutor since 2020
 ```
 
-## What it looks like
-
-<table>
-<tr>
-<td width="33%" align="center"><img src="assets/work/smarthome.jpg" alt="Example mockup: Smart-home voice assistant"/><br/><sub><b>Smart-home voice assistant</b></sub></td>
-<td width="33%" align="center"><img src="assets/work/docsearch.jpg" alt="Example mockup: AI document search with sources"/><br/><sub><b>AI document search with sources</b></sub></td>
-<td width="33%" align="center"><img src="assets/work/menu.jpg" alt="Example mockup: Multilingual menu chatbot"/><br/><sub><b>Multilingual menu chatbot</b></sub></td>
-</tr>
-<tr>
-<td width="33%" align="center"><img src="assets/work/calls.jpg" alt="Example mockup: AI phone agent"/><br/><sub><b>AI phone agent</b></sub></td>
-<td width="33%" align="center"><img src="assets/work/geo.jpg" alt="Example mockup: AI visibility (GEO) report"/><br/><sub><b>AI visibility (GEO) report</b></sub></td>
-<td width="33%" align="center"><img src="assets/work/vision.jpg" alt="Example mockup: AI camera monitoring"/><br/><sub><b>AI camera monitoring</b></sub></td>
-</tr>
-</table>
-
-<sub>Example mockups with made-up data, not screenshots of client systems.</sub>
-
 ## Previous work: Boutique Corporation
 
 **AI Engineer (Forward Deployed Engineer)**: sole engineer, embedded with the business, for a listed hotel group's CEO Office: internal platforms and AI products for the group's hotels.
